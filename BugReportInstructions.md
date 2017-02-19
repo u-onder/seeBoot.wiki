@@ -9,6 +9,6 @@ At this point, anyone should be able to open up your issue, read your descriptio
 
 If this is true, please move on to the appropriate issue tracker. Please enter only one bug per issue and do not combine issues.
 
-seeBoot Issue tracker »
+seeBoot [Issue tracker »](https://github.com/u-onder/seeBoot/issues)
 
 It is always a good idea to search through the list to see if someone has already reported your bug. If so, vote with a  reaction on the topmost description of the issue (help) and press the Subscribe button to receive updates when progress is made.
